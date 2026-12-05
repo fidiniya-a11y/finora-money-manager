@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finora - Money Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Finora<span>.</span></h1>
+        <p>Personal Money Manager</p>
+    </header>
+
+    <!-- PROFILE -->
+    
+<section class="profile">
+    <div class="profile-heading">
+        <h2>Halo, <span id="userName">Pengguna</span>!</h2>
+        <button id="editProfileBtn"
+            type="button" class="edit-btn"
+            onclick="editName()">Edit</button>
+    </div>
+
+    <div id="profileEditor" hidden>
+        <input type="text" id="nameInput"
+            placeholder="Masukkan nama baru">
+
+        <div class="profile-actions">
+            <button type="button" onclick="saveName()">
+                Simpan
+            </button>
+
+            <button type="button" class="cancel-btn"
+                onclick="cancelEditName()">
+                Batal
+            </button>
+        </div>
+    </div>
+</section>
+
+
+    <!-- TOTAL SALDO -->
+    <section class="balance-card">
+        <p>Total Seluruh Uang</p>
+        <h2 id="totalBalance">Rp0</h2>
+
+        <div class="summary">
+            <div>
+                <small>Bisa Dipakai</small>
+                <h3 id="availableBalance">Rp0</h3>
+            </div>
+            <div>
+                <small>Tabungan</small>
+                <h3 id="savingBalance">Rp0</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACCOUNTS -->
+    <section class="section">
+        <div class="section-heading">
+            <h2>Dompet & Rekening</h2>
+        </div>
+
+        <div id="accountList" class="account-grid"></div>
+
+        <h3 class="subheading">Tambah Dompet</h3>
+
+        <form id="accountForm">
+            <select id="accountType">
+                <option value="Cash">Cash</option>
+                <option value="GoPay">GoPay</option>
+                <option value="OVO">OVO</option>
+                <option value="Bank">Bank</option>
+                <option value="Lainnya">Lainnya</option>
+            </select>
+
+            <input id="accountName"
+                placeholder="Nama akun, contoh: BCA / Mandiri"
+                required>
+
+            <input id="accountAmount"
+                type="number" min="0" step="1"
+                placeholder="Saldo awal (Rp)" required>
+
+            <button type="submit">+ Tambah Akun</button>
+        </form>
+    </section>
+
+    <!-- SAVINGS -->
+    <section class="section">
+        <h2>Kelola Tabungan</h2>
+
+        <form id="savingForm">
+            <select id="savingAction">
+                <option value="deposit">Masukkan ke tabungan</option>
+                <option value="withdraw">Ambil dari tabungan</option>
+            </select>
+
+            <select id="savingAccount"></select>
+
+            <input id="savingAmount" type="number"
+                min="1" step="1" placeholder="Nominal (Rp)" required>
+
+            <button type="submit">Proses Tabungan</button>
+        </form>
+    </section>
+
+    <!-- TRANSACTION -->
+    <section class="section">
+        <h2>Transaksi Baru</h2>
+
+        <form id="transactionForm">
+            <input id="description"
+                placeholder="Nama transaksi" required>
+
+            <input id="amount" type="number"
+                min="1" step="1" placeholder="Nominal (Rp)" required>
+
+            <select id="type">
+                <option value="income">Pemasukan</option>
+                <option value="expense">Pengeluaran</option>
+            </select>
+
+            <select id="transactionAccount" required></select>
+
+            <select id="category">
+                <option>Uang Saku</option>
+                <option>Makanan</option>
+                <option>Transportasi</option>
+                <option>Pendidikan</option>
+                <option>Hiburan</option>
+                <option>Belanja</option>
+                <option>Lainnya</option>
+            </select>
+
+            <button type="submit">+ Tambah Transaksi</button>
+        </form>
+    </section>
+
+    <!-- HISTORY -->
+    <section class="section">
+        <h2>Riwayat Transaksi</h2>
+        <div id="transactionList"></div>
+    </section>
+
+    <!-- CASH CALCULATOR -->
+    <section class="section">
+        <h2>Kalkulator Uang Tunai</h2>
+        <p class="muted">Masukkan jumlah lembar setiap pecahan uang.</p>
+
+        <div id="moneyInputs"></div>
+
+        <div class="cash-total">
+            <p>Total Uang</p>
+            <h2 id="cashTotal">Rp0</h2>
+            <p id="totalSheets">0 lembar</p>
+        </div>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

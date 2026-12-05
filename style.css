@@ -1,0 +1,428 @@
+
+/* =========================
+   1. GLOBAL STYLE
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #202b3c;
+    padding: 30px 16px;
+}
+
+.container {
+    width: 100%;
+    max-width: 750px;
+    margin: auto;
+}
+
+/* =========================
+   2. HEADER
+========================= */
+
+header {
+    margin-bottom: 28px;
+}
+
+header h1 {
+    font-size: 36px;
+    font-weight: 800;
+    color: #172c4d;
+}
+
+header h1 span {
+    color: #35b98b;
+}
+
+header p {
+    color: #8993a2;
+    margin-top: 5px;
+    font-size: 14px;
+}
+
+/* =========================
+   3. PROFILE
+========================= */
+
+.profile {
+    background: white;
+    padding: 26px;
+    border-radius: 18px;
+    margin-bottom: 22px;
+}
+
+.profile-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.profile-heading h2 {
+    font-size: 25px;
+    margin: 0;
+}
+
+.profile-heading button {
+    padding: 11px 22px;
+}
+
+.profile-editor {
+    margin-top: 15px;
+}
+
+.profile-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.profile-actions button {
+    flex: 1;
+}
+
+.cancel-btn {
+    background: #edf0f4;
+    color: #455166;
+}
+
+/* =========================
+   4. BALANCE CARD
+========================= */
+
+.balance-card {
+    background: #172c4d;
+    color: white;
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 22px;
+}
+
+.balance-card > p {
+    color: #bdc9da;
+    font-size: 14px;
+}
+
+.balance-card > h2 {
+    font-size: 36px;
+    margin: 12px 0 28px;
+}
+
+.summary {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.summary small {
+    color: #bdc9da;
+    font-size: 13px;
+}
+
+.summary h3 {
+    font-size: 19px;
+    margin-top: 8px;
+}
+
+/* =========================
+   5. GENERAL SECTION
+========================= */
+
+.section {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    margin-bottom: 22px;
+}
+
+.section h2 {
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+.subheading {
+    font-size: 16px;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.muted {
+    color: #8993a2;
+    font-size: 13px;
+    margin-top: -10px;
+    margin-bottom: 15px;
+}
+
+/* =========================
+   6. INPUT & SELECT
+========================= */
+
+input,
+select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #e1e5eb;
+    border-radius: 10px;
+    background: white;
+    font-size: 14px;
+    color: #263449;
+    outline: none;
+    margin: 6px 0;
+    transition: 0.2s;
+}
+
+input:focus,
+select:focus {
+    border-color: #35b98b;
+    box-shadow: 0 0 0 3px rgba(53,185,139,0.1);
+}
+
+/* =========================
+   7. BUTTON
+========================= */
+
+button {
+    border: none;
+    padding: 14px;
+    border-radius: 10px;
+    background: #35b98b;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #269b72;
+}
+
+/* =========================
+   8. ACCOUNT / WALLET
+========================= */
+
+.account-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+}
+
+.account-card {
+    background: #fafbfc;
+    border: 1px solid #e8ebf0;
+    border-radius: 14px;
+    padding: 18px;
+    min-width: 0;
+}
+
+.account-type {
+    color: #8993a2;
+    font-size: 12px;
+}
+
+.account-card h3 {
+    font-size: 17px;
+    margin: 8px 0;
+    overflow-wrap: anywhere;
+}
+
+.account-card strong {
+    color: #269b72;
+    font-size: 18px;
+    overflow-wrap: anywhere;
+}
+
+.account-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.account-actions button {
+    flex: 1;
+    padding: 9px;
+    font-size: 12px;
+}
+
+.edit-btn {
+    background: #e8f1ff;
+    color: #2864ad;
+}
+
+.edit-btn:hover {
+    background: #d5e5ff;
+}
+
+.delete-btn {
+    background: #ffe9e9;
+    color: #d44;
+}
+
+.delete-btn:hover {
+    background: #ffd6d6;
+}
+
+/* =========================
+   9. FORMS
+========================= */
+
+.section form {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.section form button {
+    margin-top: 5px;
+}
+
+/* =========================
+   10. TRANSACTION HISTORY
+========================= */
+
+.transaction-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 0;
+    border-bottom: 1px solid #edf0f3;
+}
+
+.transaction-item:last-child {
+    border-bottom: none;
+}
+
+.transaction-item small {
+    display: block;
+    color: #8993a2;
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+.transaction-item strong {
+    overflow-wrap: anywhere;
+}
+
+.positive {
+    color: #269b72;
+}
+
+.negative {
+    color: #df5555;
+}
+
+/* =========================
+   11. CASH CALCULATOR
+========================= */
+
+.cash-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 5px 0;
+}
+
+.cash-row label {
+    font-size: 14px;
+    font-weight: 600;
+    min-width: 90px;
+}
+
+.cash-row input {
+    max-width: 130px;
+    text-align: center;
+}
+
+.cash-total {
+    background: #eaf8f2;
+    padding: 22px;
+    border-radius: 14px;
+    margin-top: 20px;
+}
+
+.cash-total p {
+    color: #52816d;
+    font-size: 13px;
+}
+
+.cash-total h2 {
+    color: #219b70;
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+/* =========================
+   12. HIDDEN ELEMENT
+========================= */
+
+[hidden] {
+    display: none !important;
+}
+
+/* =========================
+   13. RESPONSIVE MOBILE
+========================= */
+
+@media (max-width: 500px) {
+
+    body {
+        padding: 20px 12px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    .profile,
+    .section {
+        padding: 19px;
+    }
+
+    .profile-heading h2 {
+        font-size: 20px;
+    }
+
+    .balance-card {
+        padding: 23px;
+    }
+
+    .balance-card > h2 {
+        font-size: 27px;
+    }
+
+    .summary h3 {
+        font-size: 15px;
+    }
+
+    .account-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 9px;
+    }
+
+    .account-card {
+        padding: 13px;
+    }
+
+    .account-card strong {
+        font-size: 15px;
+    }
+
+    .cash-row label {
+        font-size: 13px;
+    }
+
+    .cash-row input {
+        max-width: 110px;
+    }
+
+    .transaction-item {
+        font-size: 13px;
+    }
+}
