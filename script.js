@@ -411,6 +411,19 @@ function calculateCash() {
     document.getElementById("totalSheets").textContent =
         sheets + " lembar";
 }
+// PROFILE EDIT FIX
+window.editName = function() {
+    const editor = document.getElementById("profileEditor");
+    const input = document.getElementById("nameInput");
+
+    if (!editor || !input) {
+        console.error("Elemen profil tidak ditemukan!");
+        return;
+    }
+
+    editor.hidden = false;
+    input.focus();
+};
 
 // INITIALIZE
 showName();
