@@ -426,3 +426,17 @@ button:hover {
         font-size: 13px;
     }
 }
+/* FIX PROFILE EDITOR */
+#profileEditor[hidden] {
+    display: none !important;
+}
+
+#profileEditor:not([hidden]) {
+    display: block;
+}
+
+#nameInput {
+    pointer-events: auto;
+    position: relative;
+    z-index: 2;
+}
